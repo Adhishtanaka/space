@@ -46,12 +46,12 @@ Space is a simple social media platform similar to Reddit with upvote/downvote f
      "ConnectionStrings": {
        "DefaultConnection": "Server=(localdb)\\mssqllocaldb;Database=SpaceDb;Trusted_Connection=true;MultipleActiveResultSets=true"
      },
-         "JwtSettings": {
-    "Key": "REMOVED_PUBLIC_ROTATE_ME", 
-    "Issuer": "YourAppName",
-    "Audience": "YourAppNameUsers",
-    "ExpiryMinutes": 60
-  },
+     "JwtSettings": {
+     "Key": "REMOVED_PUBLIC_ROTATE_ME", 
+     "Issuer": "YourAppName",
+     "Audience": "YourAppNameUsers",
+     "ExpiryMinutes": 60
+     },
    }
    ```
 
